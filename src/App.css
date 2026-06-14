@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Permanent+Marker&family=Special+Elite&display=swap');
+
+body {
+  /* High-resolution antique pirate map background asset */
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), 
+              url('https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+  background-size: cover;
+  color: #2c1a04;
+  font-family: 'Special Elite', system-ui;
+  padding: 30px 10px;
+  min-height: 100vh;
+}
+
+.ship-container {
+  max-width: 650px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Straw Hat Header Layout */
+.crew-title {
+  font-family: 'Cinzel Decorative', serif;
+  color: #fff;
+  font-size: 2.2rem;
+  text-shadow: 3px 3px 0px #b22222, -2px -2px 10px #000;
+  margin-bottom: 5px;
+}
+
+.jolly-roger-icon {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 10px;
+  filter: drop-shadow(0px 4px 8px rgba(0,0,0,0.5));
+}
+
+/* Captain's Log Command Deck input block */
+.command-deck {
+  background: rgba(20, 24, 33, 0.9);
+  border: 4px solid #b22222;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.pirate-input {
+  font-family: 'Special Elite', monospace;
+  font-size: 1.05rem;
+  padding: 12px 15px;
+  background-color: #f4ecd8;
+  color: #1a1105;
+  border: 2px solid #8b5a2b;
+  width: 65%;
+  outline: none;
+  font-weight: bold;
+  border-radius: 4px 0 0 4px;
+}
+
+.pirate-btn {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  background-color: #b22222;
+  color: #fff;
+  border: 2px solid #b22222;
+  padding: 10px 22px;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+  transition: all 0.2s ease;
+}
+
+.pirate-btn:hover {
+  background-color: #8b0000;
+  border-color: #8b0000;
+}
+
+/* Wanted Poster Board Container Grid */
+.bounty-board {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+@media (max-width: 500px) {
+  .bounty-board { grid-template-columns: 1fr; }
+}
+
+/* Authentic Wanted Poster Styling */
+.wanted-poster {
+  background: #f1e4c3;
+  background-image: radial-gradient(rgba(0,0,0,0.05) 1px, transparent 0);
+  background-size: 4px 4px;
+  border: 12px solid #dec393;
+  outline: 2px solid #5c4017;
+  padding: 20px 15px;
+  box-shadow: 5px 10px 20px rgba(0,0,0,0.5);
+  position: relative;
+  transform: rotate(1deg);
+  transition: transform 0.2s ease;
+}
+
+.wanted-poster:nth-child(even) {
+  transform: rotate(-1.5deg);
+}
+
+.wanted-poster:hover {
+  transform: scale(1.03) rotate(0deg);
+}
+
+.wanted-header {
+  font-family: 'Permanent Marker', sans-serif;
+  color: #3d2314;
+  font-size: 1.8rem;
+  letter-spacing: 3px;
+  margin: 0;
+  border-bottom: 2px dashed #8b5a2b;
+  padding-bottom: 5px;
+}
+
+/* Task Description area styled like the criminal photo frame */
+.poster-photo-frame {
+  background: #dfcfad;
+  border: 2px solid #a88f65;
+  margin: 15px 0;
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.task-desc {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #2b1704;
+  word-break: break-word;
+}
+
+.bounty-currency {
+  font-family: 'Permanent Marker', sans-serif;
+  font-size: 1.1rem;
+  color: #a62424;
+  letter-spacing: 1px;
+}
